@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Amazon Shopping</title>
+</head>
+
+<body>
+
+<h3>Welcome to the Amazon Shopping Page</h3>
+
+<p>
+Check out the latest deals and offers on Amazon!
+Hurry up!
+</p>
+
+<img src="image.jpg"
+     alt="Amazon Image"
+     width="200"
+     height="200">
+
+</body>
+</html>
