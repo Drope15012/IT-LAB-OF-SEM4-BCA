@@ -1,0 +1,55 @@
+External CSS (external.css)
+h3{
+    color: darkgreen;
+    font-family: Arial, sans-serif;
+}
+
+p{
+    color: darkblue;
+    font-family: Verdana, sans-serif;
+    font-size:18px;
+}
+
+html file
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>CSS Demo</title>
+
+<link rel="stylesheet" href="external.css">
+
+<style>
+h1{
+    color:blue;
+    font-family:Helvetica;
+}
+
+p{
+    color:purple;
+    font-family:Georgia;
+    font-size:18px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1 style="color:blue;font-family:Helvetica;">
+This is a Heading with Inline CSS
+</h1>
+
+<p style="color:purple;font-family:Georgia;">
+This is a paragraph with Inline CSS.
+</p>
+
+<h3>This is a Heading with External CSS</h3>
+
+<p>
+This is a paragraph with External CSS.
+</p>
+
+</body>
+</html>
