@@ -1,0 +1,89 @@
+index.html
+  <!DOCTYPE html>
+<html>
+
+<head>
+<title>College Website</title>
+</head>
+
+<body>
+
+<h1>Welcome to ABC College</h1>
+
+<a href="about.html">About</a><br>
+<a href="courses.html">Courses</a><br>
+<a href="contact.html">Contact</a>
+
+</body>
+</html>
+
+  about.html
+  <!DOCTYPE html>
+<html>
+
+<head>
+<title>About</title>
+</head>
+
+<body>
+
+<h2>About Our College</h2>
+
+<p>
+ABC College provides quality education in Engineering,
+Science and Management.
+</p>
+
+<a href="index.html">Home</a>
+
+</body>
+</html>
+
+courses.html
+  <!DOCTYPE html>
+<html>
+
+<head>
+<title>Courses</title>
+</head>
+
+<body>
+
+<h2>Courses Offered</h2>
+
+<ul>
+
+<li>BCA</li>
+
+<li>B.Sc</li>
+
+<li>B.Com</li>
+
+<li>BBA</li>
+
+</ul>
+
+<a href="index.html">Home</a>
+
+</body>
+</html>
+  contact.html
+  <!DOCTYPE html>
+<html>
+
+<head>
+<title>Contact</title>
+</head>
+
+<body>
+
+<h2>Contact Us</h2>
+
+<p>Email : abccollege@gmail.com</p>
+
+<p>Phone : 9876543210</p>
+
+<a href="index.html">Home</a>
+
+</body>
+</html>
